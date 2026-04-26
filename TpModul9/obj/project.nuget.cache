@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "w4QdO0/+1EU=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\asus\\OneDrive\\Documents\\Tugas_kuliah_Salman\\Coding Semerster 4\\KONSTRUKSI PERANGKAT LUNAK\\Praktikum\\Praktikum Minggu 10\\TpModul9\\TpModul9\\TpModul9.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\asus\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.6\\microsoft.aspnetcore.openapi.10.0.6.nupkg.sha512",
+    "C:\\Users\\asus\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": []
+}
